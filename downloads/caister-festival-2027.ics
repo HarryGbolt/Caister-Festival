@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Caister Festival//Website//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-saturday@caisterfestival.co.uk
+DTSTAMP:20261228T120000Z
+DTSTART:20270626T103000Z
+DTEND:20270626T200000Z
+SUMMARY:Caister Festival - Saturday
+LOCATION:King George V Playing Field\, Allendale Road\, Caister-on-Sea\, NR30 5ES
+DESCRIPTION:A free family community event. www.caisterfestival.co.uk
+URL:https://www.caisterfestival.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-sunday@caisterfestival.co.uk
+DTSTAMP:20261228T120000Z
+DTSTART:20270627T090000Z
+DTEND:20270627T150000Z
+SUMMARY:Caister Festival - Sunday
+LOCATION:King George V Playing Field\, Allendale Road\, Caister-on-Sea\, NR30 5ES
+DESCRIPTION:A free family community event. www.caisterfestival.co.uk
+URL:https://www.caisterfestival.co.uk/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,6 @@
+# Calendar files must keep Windows-style line endings to work everywhere
+*.ics -text
+# Never alter these files, it can corrupt them
+*.pdf binary
+*.jpg binary
+*.webp binary

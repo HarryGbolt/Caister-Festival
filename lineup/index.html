@@ -3,22 +3,27 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+<link rel="icon" type="image/png" href="/images/icon-64.png"/>
+<link rel="apple-touch-icon" href="/images/icon-180.png"/>
 <title>Line-Up – Caister Festival</title>
 <meta name="description" content="The Caister Festival 2027 line-up – live music and entertainment across the weekend of 26th &amp; 27th June."/>
+<!-- What Facebook, WhatsApp etc. show when this page is shared -->
+<link rel="canonical" href="https://www.caisterfestival.co.uk/lineup/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Caister Festival"/>
+<meta property="og:url" content="https://www.caisterfestival.co.uk/lineup/"/>
+<meta property="og:title" content="Line-Up – Caister Festival"/>
+<meta property="og:description" content="The Caister Festival 2027 line-up – live music and entertainment across the weekend of 26th &amp; 27th June."/>
+<meta property="og:image" content="https://www.caisterfestival.co.uk/images/share.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Caister Festival, 26th and 27th June 2027"/>
+<meta name="twitter:card" content="summary_large_image"/>
 <!-- Fonts: Titan One (big headings) + Poppins (everything else) -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Poppins:wght@400;500;600;700;800;900&display=swap"/>
 <link rel="stylesheet" href="../styles.css"/>
-  <!-- Google Analytics (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6C4787DRF9"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag("js", new Date());
-    gtag("config", "G-6C4787DRF9");
-  </script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -26,9 +31,9 @@
   <div class="bg-canvas" aria-hidden="true"></div>
   <!-- ===== NAVIGATION =====
          This menu is copied on every page. If you add or rename a page,
-         update it in ALL 8 pages. (main.js highlights the current page.) -->
+         update it in ALL 9 pages. (main.js highlights the current page.) -->
   <nav>
-    <a class="nav-logo" href="/">🌅 Caister Festival</a>
+    <a class="nav-logo" href="/"><img src="/images/logo-mark.webp" alt="" width="38" height="38"/>Caister Festival</a>
     <!-- Menu button: only shown on phones (opens/closes the link list) -->
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
     <div class="nav-links-wrap">
@@ -53,19 +58,21 @@
         <div style="font-size: 3rem; margin-bottom: 0.5rem;">🎵</div>
         <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Line-Up Coming Soon!</h3>
         <p style="margin-bottom: 1.2rem;">Our 2027 artists and performers are being confirmed. Follow us on social media to be the first to know when the line-up drops!</p>
-        <a href="https://www.facebook.com/profile.php?id=61551934727493" target="_blank" class="btn btn-navy">Follow us on Facebook →</a>
+        <a href="https://www.facebook.com/profile.php?id=61551934727493" target="_blank" rel="noopener" data-track="social_click" data-label="Facebook" class="btn btn-navy">Follow us on Facebook →</a>
       </div>
     </div>
   </div>
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer>
-    <div class="flogo">🌅 Caister Festival</div>
+    <img class="footer-logo" src="/images/logo.webp" alt="Caister Festival logo" width="120" height="120" loading="lazy"/>
+    <div class="flogo">Caister Festival</div>
     <p>26th &amp; 27th June 2027 · King George V Playing Field, Allendale Road, Caister-on-Sea, NR30 5ES</p>
     <p class="footer-sub">A free community event for everyone · Organised entirely by volunteers</p>
+    <p class="footer-links"><a href="/privacy/">Privacy &amp; Cookies</a> · <button type="button" data-cookie-settings>Cookie choice</button></p>
     <p class="footer-copy">© 2026 Caister Festival</p>
   </footer>
 </div>
-  <!-- Site-wide JavaScript (nav shadow + current page highlight) -->
+  <!-- Site-wide JavaScript (menu, countdown, cookie choice and visitor statistics) -->
   <script src="../main.js"></script>
 </body>
 </html>

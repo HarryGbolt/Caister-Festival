@@ -3,22 +3,27 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+<link rel="icon" type="image/png" href="/images/icon-64.png"/>
+<link rel="apple-touch-icon" href="/images/icon-180.png"/>
 <title>Stalls – Caister Festival</title>
 <meta name="description" content="Stalls at Caister Festival 2027 – local businesses, charities, crafts, food and drink. Find out how to book a stall."/>
+<!-- What Facebook, WhatsApp etc. show when this page is shared -->
+<link rel="canonical" href="https://www.caisterfestival.co.uk/stalls/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Caister Festival"/>
+<meta property="og:url" content="https://www.caisterfestival.co.uk/stalls/"/>
+<meta property="og:title" content="Stalls – Caister Festival"/>
+<meta property="og:description" content="Stalls at Caister Festival 2027 – local businesses, charities, crafts, food and drink. Find out how to book a stall."/>
+<meta property="og:image" content="https://www.caisterfestival.co.uk/images/share.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Caister Festival, 26th and 27th June 2027"/>
+<meta name="twitter:card" content="summary_large_image"/>
 <!-- Fonts: Titan One (big headings) + Poppins (everything else) -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Poppins:wght@400;500;600;700;800;900&display=swap"/>
 <link rel="stylesheet" href="../styles.css"/>
-<!-- Google Analytics (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6C4787DRF9"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag("js", new Date());
-    gtag("config", "G-6C4787DRF9");
-  </script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -26,9 +31,9 @@
   <div class="bg-canvas" aria-hidden="true"></div>
   <!-- ===== NAVIGATION =====
          This menu is copied on every page. If you add or rename a page,
-         update it in ALL 8 pages. (main.js highlights the current page.) -->
+         update it in ALL 9 pages. (main.js highlights the current page.) -->
   <nav>
-    <a class="nav-logo" href="/">🌅 Caister Festival</a>
+    <a class="nav-logo" href="/"><img src="/images/logo-mark.webp" alt="" width="38" height="38"/>Caister Festival</a>
     <!-- Menu button: only shown on phones (opens/closes the link list) -->
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
     <div class="nav-links-wrap">
@@ -48,42 +53,34 @@
     <!-- ===== SECTION: Festival Stalls ===== -->
     <div class="panel">
       <div class="sec-title">Festival Stalls</div>
-      <p class="sec-intro">From local crafts to delicious street food — there's something for everyone. Full stall list coming soon as we confirm our traders!</p>
-      <div class="notice-box center">
-        <h3>Want a Stall at Caister Festival?</h3>
-        <p>Apply using our official stall holder form and we'll be in touch!</p>
-        <a href="https://forms.gle/EUmFy8NnCZbwCcZz6" target="_blank" class="btn btn-coral">🛍️ Apply for a Stall →</a>
+      <p class="sec-intro">From local crafts to delicious street food — there's something for everyone.</p>
+      <div class="stalls-soon">
+        <div class="stalls-soon-icons" aria-hidden="true">🍔 🎨 🧶 🍕 🌿</div>
+        <h3>Stalls Being Announced</h3>
+        <p>We're confirming our food, craft and trade stalls now, and they'll be listed here as they sign up. Would you like to be one of them?</p>
+        <a href="https://forms.gle/EUmFy8NnCZbwCcZz6" target="_blank" rel="noopener" class="btn btn-coral" data-track="stall_apply_click">🛍️ Apply for a Stall →</a>
       </div>
-      <p class="cat-heading">🍽️ Food &amp; Drink</p>
-      <div class="stalls-grid">
-        <div class="stcard"><div class="sticon">🍔</div><div class="stcat">FOOD</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard"><div class="sticon">🍕</div><div class="stcat">FOOD</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard"><div class="sticon">🧇</div><div class="stcat">FOOD</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard stcard-drink"><div class="sticon">🍺</div><div class="stcat stcat-drink">DRINK</div><h3>Beer Tent</h3><p>Cold drinks and great vibes — 18+ only.</p></div>
-      </div>
-      <p class="cat-heading">🛍️ Craft &amp; Trade</p>
-      <div class="stalls-grid">
-        <div class="stcard"><div class="sticon">🎨</div><div class="stcat">CRAFT</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard"><div class="sticon">🧶</div><div class="stcat">CRAFT</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard"><div class="sticon">🌿</div><div class="stcat">TRADE</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-        <div class="stcard"><div class="sticon">📦</div><div class="stcat">TRADE</div><h3>Stall TBC</h3><p>Details coming soon!</p></div>
-      </div>
-      <p class="cat-heading">🎠 Activities</p>
+      <!-- When stalls are confirmed, copy one of the cards below for each stall.
+           Example:
+           <div class="stcard"><div class="sticon">🍕</div><div class="stcat">FOOD</div><h3>Stall name</h3><p>What they sell</p></div> -->
+      <p class="cat-heading">🎉 Also at the Festival</p>
       <div class="stalls-grid">
         <div class="stcard stcard-kids"><div class="sticon">🎡</div><div class="stcat stcat-kids">KIDS</div><h3>Fairground Rides</h3><p>Fun for children of all ages!</p></div>
-        <div class="stcard stcard-kids"><div class="sticon">🎯</div><div class="stcat stcat-kids">KIDS</div><h3>Activities TBC</h3><p>More to be announced!</p></div>
+        <div class="stcard stcard-drink"><div class="sticon">🍺</div><div class="stcat stcat-drink">DRINK</div><h3>Beer Tent</h3><p>Cold drinks and great vibes — 18+ only.</p></div>
       </div>
     </div>
   </div>
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer>
-    <div class="flogo">🌅 Caister Festival</div>
+    <img class="footer-logo" src="/images/logo.webp" alt="Caister Festival logo" width="120" height="120" loading="lazy"/>
+    <div class="flogo">Caister Festival</div>
     <p>26th &amp; 27th June 2027 · King George V Playing Field, Allendale Road, Caister-on-Sea, NR30 5ES</p>
     <p class="footer-sub">A free community event for everyone · Organised entirely by volunteers</p>
+    <p class="footer-links"><a href="/privacy/">Privacy &amp; Cookies</a> · <button type="button" data-cookie-settings>Cookie choice</button></p>
     <p class="footer-copy">© 2026 Caister Festival</p>
   </footer>
 </div>
-  <!-- Site-wide JavaScript (nav shadow + current page highlight) -->
+  <!-- Site-wide JavaScript (menu, countdown, cookie choice and visitor statistics) -->
   <script src="../main.js"></script>
 </body>
 </html>

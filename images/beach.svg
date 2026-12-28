@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" preserveAspectRatio="none">
+  <!-- Homepage beach: foam edge, then sand fading into the page colour -->
+  <defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DCA3"/><stop offset="1" stop-color="#FFF8EE"/></linearGradient></defs>
+  <path d="M0,14 C220,34 420,36 620,24 C820,12 1000,4 1200,16 V110 H0Z" fill="#fff" opacity=".8"/>
+  <path d="M0,22 C220,42 420,44 620,32 C820,20 1000,12 1200,24 V110 H0Z" fill="url(#s)"/>
+</svg>

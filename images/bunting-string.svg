@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="90" viewBox="0 0 360 90">
+  <!-- Bunting string, stays still (tiles left-to-right) -->
+  <path d="M0,8 Q180,100 360,8" stroke="#2F6EA8" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+</svg>

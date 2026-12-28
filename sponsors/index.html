@@ -3,22 +3,27 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎪</text></svg>">
+<link rel="icon" type="image/png" href="/images/icon-64.png"/>
+<link rel="apple-touch-icon" href="/images/icon-180.png"/>
 <title>Sponsors – Caister Festival</title>
 <meta name="description" content="Caister Festival 2027 sponsors and sponsorship packages. Headline sponsor: AJ Trade Plastics."/>
+<!-- What Facebook, WhatsApp etc. show when this page is shared -->
+<link rel="canonical" href="https://www.caisterfestival.co.uk/sponsors/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Caister Festival"/>
+<meta property="og:url" content="https://www.caisterfestival.co.uk/sponsors/"/>
+<meta property="og:title" content="Sponsors – Caister Festival"/>
+<meta property="og:description" content="Caister Festival 2027 sponsors and sponsorship packages. Headline sponsor: AJ Trade Plastics."/>
+<meta property="og:image" content="https://www.caisterfestival.co.uk/images/share.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Caister Festival, 26th and 27th June 2027"/>
+<meta name="twitter:card" content="summary_large_image"/>
 <!-- Fonts: Titan One (big headings) + Poppins (everything else) -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Poppins:wght@400;500;600;700;800;900&display=swap"/>
 <link rel="stylesheet" href="../styles.css"/>
-<!-- Google Analytics (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6C4787DRF9"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag("js", new Date());
-    gtag("config", "G-6C4787DRF9");
-  </script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -26,9 +31,9 @@
   <div class="bg-canvas" aria-hidden="true"></div>
   <!-- ===== NAVIGATION =====
          This menu is copied on every page. If you add or rename a page,
-         update it in ALL 8 pages. (main.js highlights the current page.) -->
+         update it in ALL 9 pages. (main.js highlights the current page.) -->
   <nav>
-    <a class="nav-logo" href="/">🌅 Caister Festival</a>
+    <a class="nav-logo" href="/"><img src="/images/logo-mark.webp" alt="" width="38" height="38"/>Caister Festival</a>
     <!-- Menu button: only shown on phones (opens/closes the link list) -->
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
     <div class="nav-links-wrap">
@@ -66,21 +71,22 @@
             <p>AJ Trade Plastics was established in 2012 to change people's perception of the double glazing industry. Since then they have grown to offer an even wider range of products including cladding, wall panels, flooring and more. They pride themselves on their customer service and doing the right thing by their customers, offering top brands at everyday low prices. AJ's mission is to make home improvement affordable to all.</p>
             <p>As a local family owned, and run, company they understand what is important to their customers. Quality, service and value. If it is important to you, it is important to AJ's.</p>
             <p>AJ Trade Plastics believe in supporting our community and are very proud supporters of many local good causes and charitable events.</p>
-            <a href="https://www.facebook.com/ajtradeplastic" class="btn btn-facebook" target="_blank" rel="noopener">Visit AJ Trade Plastics on Facebook →</a>
+            <a href="https://www.facebook.com/ajtradeplastic" class="btn btn-facebook" data-track="sponsor_click" data-label="AJ Trade Plastics" target="_blank" rel="noopener">Visit AJ Trade Plastics on Facebook →</a>
           </div>
         </div>
       </div>
 
       <!-- ---------- AREA SPONSORS ----------
            Package includes: logo, profile and backlink.
-           Copy the .sslot-logo block from Community below and wrap it in <a href="..."> for the backlink. -->
+           Copy the .sslot-logo block from Community below and wrap it in
+           <a href="..." data-track="sponsor_click" data-label="Business name"> for the backlink (this also counts the clicks). -->
       <div class="spon-level">
         <div class="spon-level-hd">
           <p class="sponsors-subhead">📍 Area Sponsors</p>
           <span class="tag tag-few">Only a few left</span>
         </div>
         <div class="spon-grid spon-grid-lg">
-          <a href="/contact/" class="sslot">Sponsor a festival area — get in touch</a>
+          <a href="/contact/" class="sslot" data-track="sponsor_enquiry_click">Sponsor a festival area — get in touch</a>
         </div>
       </div>
 
@@ -91,7 +97,7 @@
           <p class="sponsors-subhead">🎪 Supporting Sponsors</p>
         </div>
         <div class="spon-grid">
-          <a href="/contact/" class="sslot">Your logo here</a>
+          <a href="/contact/" class="sslot" data-track="sponsor_enquiry_click">Your logo here</a>
         </div>
       </div>
 
@@ -110,7 +116,7 @@
             <img src="../images/sponsors/schinkenmoon.webp" alt="SchinkenMoon logo" width="400" height="402" loading="lazy"/>
             <span class="sslot-name">SchinkenMoon</span>
           </div>
-          <a href="/contact/" class="sslot">Your logo here</a>
+          <a href="/contact/" class="sslot" data-track="sponsor_enquiry_click">Your logo here</a>
         </div>
       </div>
     </div>
@@ -193,26 +199,28 @@
         <div class="notice-icon">📄</div>
         <h3>Get the Full Sponsorship Pack</h3>
         <p>Download our sponsorship pack for the full breakdown of packages, benefits, and why Caister Festival is worth backing.</p>
-        <a href="/downloads/Caister-Festival-Sponsorship-Pack-2027.pdf" class="btn btn-navy" download>⬇ Download Sponsorship Pack (PDF)</a>
+        <a href="/downloads/Caister-Festival-Sponsorship-Pack-2027.pdf" class="btn btn-navy" download data-track="sponsor_pack_download">⬇ Download Sponsorship Pack (PDF)</a>
       </div>
 
       <div class="notice-box center">
         <div class="notice-icon">📩</div>
         <h3 class="large">Looking for Something Different?</h3>
         <p>We'd be delighted to discuss bespoke sponsorship opportunities tailored to your business — sponsoring a specific attraction, activity, printed material, or another part of the festival. We also gladly accept monetary or equipment donations, and voluntary support.</p>
-        <a href="/contact/" class="btn btn-coral">Contact Us →</a>
+        <a href="/contact/" class="btn btn-coral" data-track="sponsor_enquiry_click">Contact Us →</a>
       </div>
     </div>
   </div>
   <!-- ===== FOOTER (same on every page) ===== -->
   <footer>
-    <div class="flogo">🌅 Caister Festival</div>
+    <img class="footer-logo" src="/images/logo.webp" alt="Caister Festival logo" width="120" height="120" loading="lazy"/>
+    <div class="flogo">Caister Festival</div>
     <p>26th &amp; 27th June 2027 · King George V Playing Field, Allendale Road, Caister-on-Sea, NR30 5ES</p>
     <p class="footer-sub">A free community event for everyone · Organised entirely by volunteers</p>
+    <p class="footer-links"><a href="/privacy/">Privacy &amp; Cookies</a> · <button type="button" data-cookie-settings>Cookie choice</button></p>
     <p class="footer-copy">© 2026 Caister Festival</p>
   </footer>
 </div>
-  <!-- Site-wide JavaScript (nav shadow + current page highlight) -->
+  <!-- Site-wide JavaScript (menu, countdown, cookie choice and visitor statistics) -->
   <script src="../main.js"></script>
 </body>
 </html>
